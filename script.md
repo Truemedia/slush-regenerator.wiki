@@ -1,0 +1,1 @@
+Compile JavaScript (ES6) into single optimised JS file.
