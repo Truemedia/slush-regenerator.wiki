@@ -1,0 +1,1 @@
+Compile images to a CSS sprite (One large image with CSS rules for sub image coordinates).
