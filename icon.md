@@ -1,0 +1,1 @@
+Generate icon files of all sizes and formats from a single image.
